@@ -1,0 +1,73 @@
+/* Range Cooker Repairs — rebrand concept. Shared tokens and components. */
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --enamel: #1c3a31;      /* deep enamel green — the brand colour */
+  --enamel-deep: #142b24;
+  --enamel-soft: #2a5245;
+  --cream: #f5eee1;       /* cream enamel — page ground */
+  --cream-deep: #ebe1cf;
+  --brass: #b98a3a;       /* brass — accent, dial, rules */
+  --brass-light: #d9b56c;
+  --iron: #1d1e1c;        /* cast iron — text */
+  --pilot: #a8382b;       /* pilot red — sparing, urgent only */
+  --line: rgba(29, 30, 28, .14);
+  --serif: 'Young Serif', Georgia, serif;
+  --sans: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+  --wrap: 1180px;
+}
+
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--sans);
+  background: var(--cream);
+  color: var(--iron);
+  line-height: 1.55;
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 28px; }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.08; letter-spacing: -.01em; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 5.6vw, 4.6rem); }
+h2 { font-size: clamp(1.9rem, 3.6vw, 3rem); }
+h3 { font-size: 1.35rem; line-height: 1.2; }
+p { text-wrap: pretty; }
+
+.eyebrow {
+  font-size: .78rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
+  color: var(--brass); display: flex; align-items: center; gap: 12px;
+}
+.eyebrow::before { content: ''; width: 28px; height: 1px; background: currentColor; }
+
+/* Logo lockup */
+.logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+.logo svg { width: 44px; height: 44px; flex: none; }
+.logo-text { font-family: var(--serif); font-size: 1.22rem; line-height: 1; letter-spacing: -.005em; }
+.logo-text small {
+  display: block; font-family: var(--sans); font-size: .62rem; font-weight: 600;
+  letter-spacing: .2em; text-transform: uppercase; margin-top: 6px; color: var(--brass);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px; padding: 15px 24px; border-radius: 999px;
+  font: 600 1rem var(--sans); text-decoration: none; border: 1.5px solid transparent; cursor: pointer;
+  transition: transform .15s ease, background .15s ease, color .15s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-brass { background: var(--brass); color: var(--enamel-deep); }
+.btn-brass:hover { background: var(--brass-light); }
+.btn-ghost { border-color: rgba(245, 238, 225, .4); color: var(--cream); }
+.btn-ghost:hover { border-color: var(--cream); }
+.btn-enamel { background: var(--enamel); color: var(--cream); }
+.btn-enamel:hover { background: var(--enamel-soft); }
+
+.on-enamel { background: var(--enamel); color: var(--cream); }
+.on-iron { background: var(--iron); color: var(--cream); }
+
+section { padding: 96px 0; }
+@media (max-width: 760px) { section { padding: 64px 0; } body { font-size: 16px; } .wrap { padding: 0 20px; } }

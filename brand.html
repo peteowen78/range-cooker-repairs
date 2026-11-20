@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Range Cooker Repairs — brand board</title>
+<link rel="stylesheet" href="rcr.css">
+<style>
+  .top { background: var(--enamel); color: var(--cream); padding: 28px 0; }
+  .top .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 20px; }
+  .top .logo-text { white-space: nowrap; }
+  .top a.back { font-size: .92rem; text-decoration-color: var(--brass); text-underline-offset: 4px; }
+  .intro { background: var(--enamel); color: var(--cream); padding: 56px 0 96px; }
+  .intro h1 { margin: 20px 0 24px; max-width: 13em; }
+  .intro p { max-width: 38em; font-size: 1.15rem; color: rgba(245,238,225,.85); }
+  section { padding: 80px 0; border-bottom: 1px solid var(--line); }
+  .head { display: grid; grid-template-columns: 300px 1fr; gap: 48px; margin-bottom: 40px; }
+  .head h2 { font-size: 2rem; margin-top: 14px; }
+  .head p { color: rgba(29,30,28,.76); max-width: 40em; align-self: end; }
+
+  /* Logos */
+  .logos { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; }
+  .tile { border-radius: 18px; min-height: 260px; display: grid; place-items: center; padding: 32px; position: relative; border: 1px solid var(--line); }
+  .tile.g { background: var(--enamel); color: var(--cream); border: 0; }
+  .tile.i { background: var(--iron); color: var(--cream); border: 0; }
+  .tile.b { background: var(--brass); color: var(--enamel-deep); border: 0; }
+  .tile small.tag { position: absolute; left: 20px; bottom: 16px; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; opacity: .6; }
+  .lock-xl svg { width: 92px; height: 92px; }
+  .lock-xl .logo-text { font-size: 2.5rem; }
+  .lock-xl .logo-text small { font-size: .8rem; margin-top: 12px; }
+  .stacked { text-align: center; }
+  .stacked svg { width: 84px; height: 84px; margin: 0 auto 14px; }
+  .stacked .logo-text { font-size: 1.5rem; line-height: 1.05; }
+  .mark-only svg { width: 120px; height: 120px; }
+  .b .logo-text small { color: var(--enamel-deep); }
+
+  /* Dial system */
+  .dials { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 16px; }
+  .dials div { background: var(--cream-deep); border-radius: 18px; padding: 26px; text-align: center; }
+  .dials svg { width: 72px; height: 72px; margin: 0 auto 14px; }
+  .dials b { display: block; font-family: var(--serif); font-weight: 400; font-size: 1.15rem; }
+  .dials span { font-size: .88rem; color: rgba(29,30,28,.66); }
+
+  /* Colour */
+  .swatches { display: grid; grid-template-columns: 2fr 1.4fr 1fr 1fr .6fr; gap: 16px; }
+  .sw { border-radius: 18px; height: 220px; padding: 20px; display: flex; flex-direction: column; justify-content: flex-end; font-size: .86rem; }
+  .sw b { font-family: var(--serif); font-weight: 400; font-size: 1.2rem; }
+
+  /* Type */
+  .type { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+  .type > div { border: 1px solid var(--line); border-radius: 18px; padding: 36px; }
+  .type .big { font-family: var(--serif); font-size: clamp(2.4rem, 5vw, 4.2rem); line-height: 1.02; margin: 14px 0 18px; }
+  .type .meta { font-size: .76rem; letter-spacing: .14em; text-transform: uppercase; color: var(--brass); font-weight: 600; }
+  .type .body { font-size: 1.1rem; margin: 14px 0 18px; }
+  .type .alpha { color: rgba(29,30,28,.6); font-size: .95rem; word-break: break-all; }
+
+  /* Voice */
+  .voice { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .voice article { background: var(--cream-deep); border-radius: 18px; padding: 30px; }
+  .voice h3 { margin-bottom: 10px; }
+  .voice p { font-size: .96rem; color: rgba(29,30,28,.78); }
+  .voice .say { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); font-family: var(--serif); font-size: 1.1rem; color: var(--enamel); }
+  .voice .not { margin-top: 10px; font-size: .88rem; color: rgba(29,30,28,.5); text-decoration: line-through; }
+  .lines { margin-top: 16px; background: var(--enamel); color: var(--cream); border-radius: 18px; padding: 44px; display: grid; gap: 14px; }
+  .lines p { font-family: var(--serif); font-size: clamp(1.4rem, 2.8vw, 2.2rem); line-height: 1.15; }
+  .lines p:nth-child(even) { color: var(--brass-light); }
+
+  /* Applications */
+  .apps { display: grid; grid-template-columns: 1.6fr 1fr; gap: 16px; }
+  .app { border-radius: 18px; background: var(--cream-deep); padding: 28px; position: relative; overflow: hidden; }
+  .app small.tag { display: block; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; opacity: .6; margin-top: 18px; }
+  .sticker { width: 230px; height: 230px; border-radius: 50%; background: var(--enamel); color: var(--cream); margin: 10px auto; display: grid; place-items: center; text-align: center; border: 6px solid var(--brass); }
+  .sticker svg { width: 46px; height: 46px; margin: 0 auto 8px; }
+  .sticker > div { padding: 0 30px; }
+  .sticker b { font-family: var(--serif); font-weight: 400; font-size: 1rem; line-height: 1.1; display: block; }
+  .sticker span { display: block; font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; color: var(--brass-light); margin-top: 8px; }
+  .card-mock { background: var(--enamel); color: var(--cream); border-radius: 12px; aspect-ratio: 85/55; max-width: 360px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 14px 30px rgba(20,43,36,.25); }
+  .card-mock p { font-size: .82rem; line-height: 1.5; color: rgba(245,238,225,.8); }
+  .card-mock p b { color: var(--brass-light); font-weight: 600; }
+  .apps2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+
+  @media (max-width: 900px) {
+    .head, .logos, .type, .voice, .apps, .apps2 { grid-template-columns: 1fr; gap: 16px; }
+    .dials { grid-template-columns: 1fr 1fr; }
+    .swatches { grid-template-columns: 1fr 1fr; }
+    .sw { height: 150px; }
+    .lock-xl .logo-text { font-size: 1.6rem; }
+    .lock-xl svg { width: 64px; height: 64px; }
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="dial" viewBox="0 0 48 48">
+    <g fill="none" stroke="#b98a3a" stroke-width="1.6" stroke-linecap="round"><path d="M24 3.5v4M9.5 9.5l2.8 2.8M3.5 24h4M38.5 9.5l-2.8 2.8M44.5 24h-4"/></g>
+    <circle cx="24" cy="25" r="14.5" fill="#b98a3a"/>
+    <circle cx="24" cy="25" r="10" fill="none" stroke="#142b24" stroke-width="1.2" opacity=".45"/>
+    <path d="M24 25 33.2 15.8" stroke="#142b24" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="24" cy="25" r="2.4" fill="#142b24"/>
+  </symbol>
+  <!-- one-colour version for brass ground -->
+  <symbol id="dial-mono" viewBox="0 0 48 48">
+    <g fill="none" stroke="#142b24" stroke-width="1.6" stroke-linecap="round"><path d="M24 3.5v4M9.5 9.5l2.8 2.8M3.5 24h4M38.5 9.5l-2.8 2.8M44.5 24h-4"/></g>
+    <circle cx="24" cy="25" r="14.5" fill="#142b24"/>
+    <path d="M24 25 33.2 15.8" stroke="#b98a3a" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="24" cy="25" r="2.4" fill="#b98a3a"/>
+  </symbol>
+  <!-- dial with variable pointer -->
+  <symbol id="d-base" viewBox="0 0 48 48">
+    <g fill="none" stroke="#b98a3a" stroke-width="1.6" stroke-linecap="round"><path d="M24 3.5v4M9.5 9.5l2.8 2.8M3.5 24h4M38.5 9.5l-2.8 2.8M44.5 24h-4"/></g>
+    <circle cx="24" cy="25" r="14.5" fill="#1c3a31"/>
+    <circle cx="24" cy="25" r="2.4" fill="#d9b56c"/>
+  </symbol>
+</svg>
+
+<div class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg><use href="#dial"/></svg><span class="logo-text">Range Cooker Repairs<small>Est. 1996 · Cheshire</small></span></a>
+    <a class="back" href="index.html">View the homepage design</a>
+  </div>
+</div>
+
+<div class="intro">
+  <div class="wrap">
+    <div class="eyebrow">Brand concept · Enamel &amp; brass</div>
+    <h1>A specialist should look like one.</h1>
+    <p>Range Cooker Repairs looks after cookers that cost as much as a small car, yet its current identity could belong to any appliance firm. This concept borrows its look from the cookers themselves: deep enamel, cream, brass fittings and a control dial turned to “on”.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">01 Logo</div><h2>The dial</h2></div>
+      <p>The mark is a brass control knob, turned on, with the five heat ticks above it. It says “cooker” without drawing one, works at favicon size, and stamps cleanly onto a van door, a uniform or a service sticker.</p>
+    </div>
+    <div class="logos">
+      <div class="tile g"><span class="logo lock-xl"><svg><use href="#dial"/></svg><span class="logo-text">Range Cooker Repairs<small>Est. 1996 · Cheshire</small></span></span><small class="tag">Primary, on enamel</small></div>
+      <div class="tile"><span class="stacked"><svg><use href="#dial"/></svg><span class="logo-text">Range Cooker<br>Repairs</span></span><small class="tag">Stacked, on cream</small></div>
+      <div class="tile i mark-only"><svg><use href="#dial"/></svg><small class="tag">Mark only</small></div>
+    </div>
+    <div class="dials">
+      <div><svg viewBox="0 0 48 48"><use href="#d-base"/><path d="M24 25V12" stroke="#d9b56c" stroke-width="3.2" stroke-linecap="round"/></svg><b>Service</b><span>Dial at twelve: a routine check</span></div>
+      <div><svg viewBox="0 0 48 48"><use href="#d-base"/><path d="M24 25 33.2 15.8" stroke="#d9b56c" stroke-width="3.2" stroke-linecap="round"/></svg><b>Repair</b><span>The logo position: back on</span></div>
+      <div><svg viewBox="0 0 48 48"><use href="#d-base"/><path d="M24 25h13" stroke="#d9b56c" stroke-width="3.2" stroke-linecap="round"/></svg><b>Install</b><span>Full turn: a new cooker fitted</span></div>
+      <div><svg viewBox="0 0 48 48"><use href="#d-base"/><path d="M24 25 14.8 15.8" stroke="#d9b56c" stroke-width="3.2" stroke-linecap="round"/></svg><b>Parts</b><span>Turned back: found in the warehouse</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">02 Colour</div><h2>Straight off the cooker</h2></div>
+      <p>Enamel green leads and cream carries the reading. Brass is the accent, used the way it is on a real range: on dials, rails and small details. Pilot red is kept for genuine warnings only.</p>
+    </div>
+    <div class="swatches">
+      <div class="sw" style="background:#1c3a31;color:#f5eee1"><b>Enamel green</b>#1C3A31</div>
+      <div class="sw" style="background:#f5eee1;border:1px solid var(--line)"><b>Cream</b>#F5EEE1</div>
+      <div class="sw" style="background:#b98a3a;color:#142b24"><b>Brass</b>#B98A3A</div>
+      <div class="sw" style="background:#1d1e1c;color:#f5eee1"><b>Cast iron</b>#1D1E1C</div>
+      <div class="sw" style="background:#a8382b;color:#f5eee1"><b>Pilot</b>#A8382B</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">03 Type</div><h2>Badge serif, plain sans</h2></div>
+      <p>Young Serif has the weight and warmth of a cast maker’s badge. Instrument Sans keeps everything practical: phone numbers, part names and forms. Both are free Google fonts, so there are no licence costs.</p>
+    </div>
+    <div class="type">
+      <div><span class="meta">Headlines · Young Serif</span><p class="big">Kept cooking since 1996.</p><p class="alpha" style="font-family:var(--serif)">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789</p></div>
+      <div><span class="meta">Body · Instrument Sans</span><p class="body">Our engineers arrive with the right parts on the van, so most cookers are working again the same visit.</p><p class="alpha">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">04 Voice</div><h2>Sounds like the engineer</h2></div>
+      <p>The reviews describe people who turn up, explain things plainly and don’t upsell. The writing should sound the same.</p>
+    </div>
+    <div class="voice">
+      <article><h3>Plain</h3><p>Name the fault and the part. No capitals for emphasis, no sales language.</p><p class="say">“Burner lights, then goes out? That’s usually the thermocouple.”</p><p class="not">AUTHORISED COOKER REPAIR AGENTS FOR:</p></article>
+      <article><h3>Confident</h3><p>Thirty years and a warehouse of parts earn a direct tone. State it and move on.</p><p class="say">“Told it can’t be fixed? We’ll bring the part.”</p><p class="not">We endeavour to provide high-quality solutions.</p></article>
+      <article><h3>On the customer’s side</h3><p>Repair before replace, and honest when a repair isn’t worth it.</p><p class="say">“A good range cooker should outlast the kitchen around it.”</p><p class="not">Upgrade to a new model today!</p></article>
+    </div>
+    <div class="lines">
+      <p>Told it can’t be fixed? We’ll bring the part.</p>
+      <p>Kept cooking since 1996.</p>
+      <p>Repair, don’t replace.</p>
+      <p>Let’s get it cooking again.</p>
+    </div>
+  </div>
+</section>
+
+<section style="border-bottom:0">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">05 In use</div><h2>Out on the road</h2></div>
+      <p>The identity has to work hardest on the vans, which are the firm’s biggest advert, and on what the engineer leaves behind in the kitchen.</p>
+    </div>
+    <div class="apps">
+      <div class="app">
+        <svg viewBox="0 0 640 300" role="img" aria-label="Van livery mock-up">
+          <ellipse cx="320" cy="270" rx="290" ry="10" fill="rgba(29,30,28,.12)"/>
+          <path d="M40 250V90a22 22 0 0 1 22-22h350a20 20 0 0 1 14 6l92 62a40 40 0 0 1 16 22l14 46v46z" fill="#1c3a31"/>
+          <path d="M436 92h-16v64h110l-70-52a40 40 0 0 0-24-12z" fill="#0f211b" opacity=".85"/>
+          <path d="M40 216h568v34H40z" fill="#142b24"/>
+          <path d="M40 212h568" stroke="#b98a3a" stroke-width="4"/>
+          <path d="M410 70v142" stroke="#142b24" stroke-width="2"/>
+          <g transform="translate(70 96) scale(1.5)"><use href="#dial" width="48" height="48"/></g>
+          <text x="156" y="128" font-family="Young Serif, serif" font-size="24" fill="#f5eee1">Range Cooker Repairs</text>
+          <text x="157" y="152" font-family="Instrument Sans, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="#d9b56c">EST. 1996 · CHESHIRE · GAS SAFE 168990</text>
+          <text x="70" y="198" font-family="Young Serif, serif" font-size="21" fill="#d9b56c">0333 433 0918</text>
+          <text x="238" y="198" font-family="Instrument Sans, sans-serif" font-size="13" fill="#f5eee1" opacity=".8">Kept cooking since 1996.</text>
+          <circle cx="150" cy="252" r="34" fill="#1d1e1c"/><circle cx="150" cy="252" r="15" fill="#b98a3a"/>
+          <circle cx="500" cy="252" r="34" fill="#1d1e1c"/><circle cx="500" cy="252" r="15" fill="#b98a3a"/>
+        </svg>
+        <small class="tag">Van livery</small>
+      </div>
+      <div class="app">
+        <div class="sticker"><div><svg><use href="#dial"/></svg><b>Serviced by<br>Range Cooker Repairs</b><span>0333 433 0918</span></div></div>
+        <small class="tag">Service sticker, left inside the door</small>
+      </div>
+    </div>
+    <div class="apps2">
+      <div class="app">
+        <div class="card-mock">
+          <span class="logo"><svg><use href="#dial"/></svg><span class="logo-text">Range Cooker Repairs<small>Est. 1996 · Cheshire</small></span></span>
+          <p><b>Your engineer today</b><br>12-month warranty on parts and labour<br>0333 433 0918 · Gas Safe 168990</p>
+        </div>
+        <small class="tag">Engineer’s card</small>
+      </div>
+      <div class="app tile b" style="min-height:0;border-radius:18px">
+        <span class="logo lock-xl"><svg><use href="#dial-mono"/></svg><span class="logo-text">Range Cooker Repairs<small>Est. 1996 · Cheshire</small></span></span>
+        <small class="tag">One-colour, on brass</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
