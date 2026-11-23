@@ -2,460 +2,116 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Range Cooker Repairs — homepage concept</title>
-<link rel="stylesheet" href="rcr.css">
+<meta name="robots" content="noindex, nofollow">
+<title>Range Cooker Repairs: ideas from Pete Owen Design (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-  section[id], div[id] { scroll-margin-top: 84px; }
-
-  /* Top strip */
-  .strip { background: var(--enamel-deep); color: rgba(245,238,225,.82); font-size: .82rem; }
-  .strip .wrap { display: flex; justify-content: space-between; gap: 20px; padding-top: 9px; padding-bottom: 9px; }
-  .strip b { color: var(--brass-light); font-weight: 600; }
-  .strip a { text-decoration: none; }
-
-  /* Header */
-  header.nav { background: var(--enamel); color: var(--cream); position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgba(245,238,225,.12); }
-  header.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 16px; padding-bottom: 16px; }
-  nav.links { display: flex; gap: 30px; font-size: .95rem; font-weight: 500; }
-  nav.links a { text-decoration: none; opacity: .85; white-space: nowrap; }
-  nav.links a:hover { opacity: 1; color: var(--brass-light); }
-  header.nav .btn { padding: 11px 20px; font-size: .92rem; white-space: nowrap; }
-
-  /* Hero */
-  .hero { background: var(--enamel); color: var(--cream); padding: 72px 0 0; overflow: hidden; }
-  .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: end; }
-  .hero-copy { padding-bottom: 84px; }
-  .hero h1 { margin: 22px 0 24px; }
-  .hero h1 em { font-style: normal; color: var(--brass-light); }
-  .hero p.lede { font-size: 1.2rem; max-width: 34em; color: rgba(245,238,225,.86); }
-  .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
-  .hero-facts { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 40px; padding-top: 26px; border-top: 1px solid rgba(245,238,225,.16); font-size: .92rem; color: rgba(245,238,225,.8); }
-  .hero-facts span { display: flex; align-items: center; gap: 9px; }
-  .hero-facts span::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--brass); }
-  .cooker { align-self: end; }
-
-  /* Brands */
-  .brands { padding: 40px 0; border-bottom: 1px solid var(--line); }
-  .brands .wrap { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: center; }
-  .brands p { font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: rgba(29,30,28,.6); }
-  .brands ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 34px; font-family: var(--serif); font-size: 1.3rem; color: var(--enamel); }
-
-  /* Story */
-  .story-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 72px; align-items: start; }
-  .story h2 { margin: 18px 0 22px; }
-  .story p + p { margin-top: 16px; }
-  .steps { list-style: none; padding: 0; counter-reset: s; border-top: 1px solid var(--line); }
-  .steps li { counter-increment: s; display: grid; grid-template-columns: 64px 1fr; gap: 18px; padding: 28px 0; border-bottom: 1px solid var(--line); }
-  .steps li::before { content: counter(s, decimal-leading-zero); font-family: var(--serif); font-size: 1.7rem; color: var(--brass); }
-  .steps h3 { margin-bottom: 6px; }
-  .steps p { color: rgba(29,30,28,.76); }
-
-  /* Services */
-  .services { background: var(--cream-deep); }
-  .section-head { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 48px; }
-  .section-head h2 { margin-top: 18px; max-width: 14em; }
-  .section-head p { max-width: 26em; color: rgba(29,30,28,.76); }
-  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-  .card { background: var(--cream); border: 1px solid var(--line); border-radius: 18px; padding: 28px 26px 30px; display: flex; flex-direction: column; gap: 12px; }
-  .card svg { width: 46px; height: 46px; margin-bottom: 10px; }
-  .card p { font-size: .96rem; color: rgba(29,30,28,.76); }
-  .card a { margin-top: auto; padding-top: 10px; font-weight: 600; font-size: .92rem; color: var(--enamel); text-decoration-color: var(--brass); text-underline-offset: 4px; }
-
-  /* Faults */
-  .faults-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
-  .faults h2 { margin: 18px 0 20px; }
-  .fault-list { list-style: none; padding: 0; border-top: 1px solid rgba(245,238,225,.18); }
-  .fault-list li { display: flex; justify-content: space-between; gap: 20px; padding: 17px 0; border-bottom: 1px solid rgba(245,238,225,.18); }
-  .fault-list b { font-weight: 500; }
-  .fault-list span { color: var(--brass-light); font-size: .92rem; text-align: right; }
-  .faults p { color: rgba(245,238,225,.82); max-width: 30em; }
-
-  /* Hero booking bar */
-  .hero .book { margin-top: 34px; background: var(--cream); color: var(--iron); border-radius: 18px; padding: 8px; display: grid; grid-template-columns: 1.2fr 1fr auto; gap: 6px; max-width: 600px; box-shadow: 0 20px 40px -20px rgba(0,0,0,.5); }
-  .hero .book label { display: grid; gap: 2px; padding: 8px 14px; font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: rgba(29,30,28,.6); }
-  .hero .book label + label { border-left: 1px solid var(--line); }
-  .hero .book select, .hero .book input { border: 0; background: transparent; padding: 2px 0; font: 600 1.02rem var(--sans); color: var(--iron); outline: 0; border-radius: 0; }
-  .hero .book .btn { grid-column: auto; border-radius: 12px; white-space: nowrap; }
-  .or-call { margin-top: 16px; font-size: .98rem; color: rgba(245,238,225,.8); }
-  .or-call a { color: var(--brass-light); font-weight: 600; text-underline-offset: 4px; }
-  .hero-facts { margin-top: 30px; }
-
-  /* Fault finder */
-  .faults-grid { align-items: start; }
-  .symptoms { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
-  .symptoms button { font: 500 .96rem var(--sans); color: var(--cream); background: transparent; border: 1.5px solid rgba(245,238,225,.28); border-radius: 999px; padding: 10px 17px; cursor: pointer; transition: border-color .15s, background .15s, color .15s; }
-  .symptoms button:hover { border-color: var(--brass-light); }
-  .symptoms button[aria-pressed="true"] { background: var(--brass); border-color: var(--brass); color: var(--enamel-deep); font-weight: 600; }
-  .answer { background: var(--cream); color: var(--iron); border-radius: 22px; padding: 36px; display: grid; gap: 16px; }
-  .answer small { font-size: .74rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--brass); }
-  .answer h3 { font-size: 1.9rem; line-height: 1.1; }
-  .faults .answer p { color: rgba(29,30,28,.76); max-width: none; }
-  .answer .van { display: flex; align-items: center; gap: 10px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 14px 0; font-weight: 600; font-size: .93rem; color: var(--enamel); }
-  .answer .van svg { width: 22px; height: 22px; flex: none; }
-  .answer .btn { justify-self: start; }
-
-  /* Promise */
-  .promise .grid { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
-  .promise .grid div { padding: 36px 28px; border-right: 1px solid var(--line); }
-  .promise .grid div:last-child { border-right: 0; }
-  .promise strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 2.5rem; line-height: 1; color: var(--enamel); margin-bottom: 12px; }
-  .promise p { font-size: .96rem; color: rgba(29,30,28,.76); }
-
-  /* Reviews */
-  .reviews { background: var(--cream-deep); }
-  .quotes { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 18px; }
-  .quote { background: var(--cream); border-radius: 18px; padding: 32px 30px; border: 1px solid var(--line); display: flex; flex-direction: column; gap: 22px; }
-  .quote.big { background: var(--enamel); color: var(--cream); border: 0; }
-  .quote blockquote { font-family: var(--serif); font-size: 1.25rem; line-height: 1.35; }
-  .quote.big blockquote { font-size: 1.75rem; line-height: 1.25; }
-  .quote cite { margin-top: auto; font-style: normal; font-size: .88rem; opacity: .75; }
-  .stars { color: var(--brass); letter-spacing: 3px; font-size: .95rem; }
-  .placeholder-note { margin-top: 18px; font-size: .82rem; color: rgba(29,30,28,.55); }
-
-  /* Coverage */
-  .cover-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
-  .cover h2 { margin: 18px 0 20px; }
-  .regions { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; border-top: 1px solid var(--line); }
-  .regions li { padding: 13px 0; border-bottom: 1px solid var(--line); display: flex; align-items: center; gap: 10px; font-weight: 500; }
-  .regions li::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--brass); }
-
-  /* Callout */
-  .callout-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: start; }
-  .callout h2 { margin: 18px 0 20px; }
-  .callout .lede { color: rgba(245,238,225,.82); max-width: 28em; }
-  .phone { font-family: var(--serif); font-size: clamp(2rem, 4vw, 3rem); color: var(--brass-light); text-decoration: none; display: inline-block; margin-top: 28px; }
-  form { background: var(--cream); color: var(--iron); border-radius: 22px; padding: 34px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  label { display: grid; gap: 7px; font-size: .84rem; font-weight: 600; }
-  label.full { grid-column: 1 / -1; }
-  input, textarea, select { font: 400 1rem var(--sans); padding: 13px 14px; border: 1px solid rgba(29,30,28,.25); border-radius: 10px; background: #fffaf0; color: inherit; width: 100%; }
-  input:focus, textarea:focus, select:focus { outline: 2px solid var(--brass); outline-offset: 1px; }
-  form .btn { grid-column: 1 / -1; justify-content: center; }
-  form small { grid-column: 1 / -1; color: rgba(29,30,28,.6); font-size: .84rem; }
-
-  /* Footer */
-  footer { background: var(--iron); color: rgba(245,238,225,.72); padding: 64px 0 36px; font-size: .92rem; }
-  .foot { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; }
-  footer h4 { font: 600 .76rem var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--brass-light); margin-bottom: 14px; }
-  footer ul { list-style: none; padding: 0; display: grid; gap: 8px; }
-  footer a { text-decoration: none; }
-  footer a:hover { color: var(--cream); }
-  footer .logo { color: var(--cream); margin-bottom: 18px; }
-  .legal { margin-top: 48px; padding-top: 22px; border-top: 1px solid rgba(245,238,225,.14); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: .82rem; }
-
-  @media (max-width: 1080px) { nav.links { display: none; } }
-  @media (max-width: 980px) {
-    .hero-grid, .story-grid, .faults-grid, .cover-grid, .callout-grid { grid-template-columns: 1fr; gap: 40px; }
-    .hero-copy { padding-bottom: 0; }
-    .cards, .promise .grid { grid-template-columns: 1fr 1fr; }
-    .promise .grid div:nth-child(2) { border-right: 0; }
-    .promise .grid div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
-    .quotes { grid-template-columns: 1fr; }
-    .brands .wrap { grid-template-columns: 1fr; gap: 14px; }
-    .section-head { flex-direction: column; align-items: start; }
-    .foot { grid-template-columns: 1fr 1fr; }
-  }
-  @media (max-width: 560px) {
-    .strip .hide-s { display: none; }
-    .cards, .promise .grid, .regions, form { grid-template-columns: 1fr; }
-    .hero .book { grid-template-columns: 1fr; }
-    .hero .book label + label { border-left: 0; border-top: 1px solid var(--line); }
-    .promise .grid div { border-right: 0; border-bottom: 1px solid var(--line); }
-    .promise .grid div:last-child { border-bottom: 0; }
-    header.nav .btn { display: none; }
-    .foot { grid-template-columns: 1fr; }
+  :root{--page:#F4F6F3;--card:#FFFFFF;--ink:#17201B;--soft:#55615A;--line:#DCE2DD;--r:10px}
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--page);color:var(--ink);font:400 18px/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  .top{padding:28px 0 0}
+  .brand{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:16px;text-decoration:none}
+  .brand .pod{height:20px;width:auto}
+  header{padding:72px 0 44px}
+  h1{font-size:clamp(38px,6.4vw,72px);line-height:1.02;letter-spacing:-.03em;font-weight:800;margin:0 0 22px;max-width:14ch}
+  .lede{font-size:21px;color:var(--soft);max-width:54ch;margin:0}
+  .routes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:0 0 88px}
+  .routes.one{grid-template-columns:1fr;max-width:540px}
+  .route{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 30px 28px;text-decoration:none;transition:transform .2s ease,border-color .2s ease}
+  .route:hover{transform:translateY(-2px);border-color:var(--ink)}
+  .route:active{transform:translateY(0)}
+  .route.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .kicker{font-size:15px;font-weight:700;color:var(--soft)}
+  .route.dark .kicker{color:#B9C4BD}
+  .route strong{font-size:28px;line-height:1.15;letter-spacing:-.015em;font-weight:800}
+  .rtext{color:var(--soft);max-width:44ch}
+  .route.dark .rtext{color:#D5DDD8}
+  .go{margin-top:auto;padding-top:12px;font-weight:700}
+  .go::after{content:" \2192"}
+  #designs{scroll-margin-top:24px;margin:0 0 72px}
+  h2{font-size:34px;line-height:1.1;letter-spacing:-.02em;margin:0 0 10px}
+  .sub{color:var(--soft);margin:0 0 32px;max-width:60ch}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px 28px}
+  .grid.single{grid-template-columns:1fr;max-width:760px}
+  .design{display:flex;flex-direction:column}
+  .shot{display:block;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#E6EBE7;aspect-ratio:16/10}
+  .shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s ease}
+  .shot:hover img{transform:scale(1.02)}
+  .dtext h3{font-size:23px;line-height:1.2;margin:18px 0 6px}
+  .dtext p{margin:0 0 12px;color:var(--soft);max-width:52ch}
+  .links{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;font-size:16px;border-radius:var(--r);padding:11px 18px}
+  .btn:hover{background:#2B3A32}
+  .ghost{display:inline-block;text-decoration:none;font-weight:700;font-size:16px;border:1.5px solid var(--ink);border-radius:var(--r);padding:10px 17px}
+  .ghost:hover{background:var(--card)}
+  footer{border-top:1px solid var(--line);padding:26px 0 52px;font-size:15px;color:var(--soft)}
+  footer p{margin:0 0 8px;max-width:70ch}
+  footer .pod{height:13px;width:auto;vertical-align:-1px;margin-right:8px;color:var(--ink)}
+  .contact{color:var(--ink);font-weight:500}
+  @media (prefers-reduced-motion:reduce){.route,.shot img{transition:none}.route:hover{transform:none}.shot:hover img{transform:none}}
+  @media (max-width:760px){
+    body{font-size:17px}
+    .wrap{padding:0 18px}
+    header{padding:44px 0 30px}
+    .routes,.grid{grid-template-columns:1fr}
+    .routes{margin-bottom:60px}
+    .route{padding:24px 22px}
+    .route strong{font-size:24px}
+    h2{font-size:28px}
   }
 </style>
 </head>
 <body>
 
-<!-- Reusable dial mark -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="dial" viewBox="0 0 48 48">
-    <g fill="none" stroke="#b98a3a" stroke-width="1.6" stroke-linecap="round">
-      <path d="M24 3.5v4M9.5 9.5l2.8 2.8M3.5 24h4M38.5 9.5l-2.8 2.8M44.5 24h-4"/>
-    </g>
-    <circle cx="24" cy="25" r="14.5" fill="#b98a3a"/>
-    <circle cx="24" cy="25" r="10" fill="none" stroke="#142b24" stroke-width="1.2" opacity=".45"/>
-    <path d="M24 25 33.2 15.8" stroke="#142b24" stroke-width="3.2" stroke-linecap="round"/>
-    <circle cx="24" cy="25" r="2.4" fill="#142b24"/>
-  </symbol>
-</svg>
+<div class="wrap top"><a class="brand" href="index.html"><svg class="pod" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg>Pete Owen Design</a></div>
 
-<div class="strip">
-  <div class="wrap">
-    <span><b>Gas Safe registered</b> No. 168990 <span class="hide-s">· Covering mainland UK from Cheshire</span></span>
-    <a href="tel:03334330918">Call <b>0333 433 0918</b></a>
-  </div>
-</div>
-
-<header class="nav">
-  <div class="wrap">
-    <a class="logo" href="#">
-      <svg><use href="#dial"/></svg>
-      <span class="logo-text">Range Cooker Repairs<small>Est. 1996 · Cheshire</small></span>
-    </a>
-    <nav class="links">
-      <a href="#services">Repairs &amp; servicing</a>
-      <a href="#brands">Brands</a>
-      <a href="#areas">Areas</a>
-      <a href="#faults">Fault finder</a>
-      <a href="#reviews">Reviews</a>
-      <a href="brand.html">Brand board</a>
-    </nav>
-    <a class="btn btn-brass" href="#callout">Request a callout</a>
-  </div>
+<div class="wrap">
+<header>
+  <h1>Ideas for Range Cooker Repairs</h1>
+  <p class="lede">We spent some time with your current website and put together two things for you to look at: a plain-English check of how easily people and AI assistants can find you online, and a design concept for a new website.</p>
 </header>
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <div class="eyebrow">Range cooker specialists since 1996</div>
-      <h1>Told it can’t be fixed? <em>We’ll bring the part.</em></h1>
-      <p class="lede">Repairs and servicing for Rangemaster, Falcon, Lacanche, La Cornue and more. Our engineers arrive with the right parts on the van, so most cookers are working again the same visit.</p>
-      <form class="book" onsubmit="location.hash='callout';return false">
-        <label>Your cooker
-          <select><option>Rangemaster</option><option>Falcon</option><option>Mercury</option><option>Lacanche</option><option>La Cornue</option><option>Britannia</option><option>Bertazzoni</option><option>ILVE</option><option>AGA Masterchef</option><option>Another make</option></select>
-        </label>
-        <label>Postcode<input type="text" placeholder="CW9 6FY" autocomplete="postal-code"></label>
-        <button class="btn btn-brass" type="submit">Request a callout</button>
-      </form>
-      <p class="or-call">Or call <a href="tel:03334330918">0333 433 0918</a></p>
-      <div class="hero-facts">
-        <span>12-month parts &amp; labour warranty</span>
-        <span>Genuine parts only</span>
-        <span>Gas, LPG, electric &amp; induction</span>
-      </div>
-    </div>
-
-    <!-- Range cooker, front elevation -->
-    <svg class="cooker" viewBox="0 0 520 430" role="img" aria-label="Line drawing of a range cooker">
-      <g fill="none" stroke="#d9b56c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
-        <!-- pan supports -->
-        <path d="M52 62h80M150 62h80M290 62h80M388 62h80M70 62v-12h44v12M168 62v-12h44v12M308 62v-12h44v12M406 62v-12h44v12M242 62v-8h36v8"/>
-        <!-- hob -->
-        <rect x="30" y="62" width="460" height="16" rx="3" fill="#2a5245"/>
-        <!-- body -->
-        <rect x="36" y="78" width="448" height="318" rx="4" fill="#142b24"/>
-        <!-- control panel -->
-        <path d="M36 138h448"/>
-        <!-- doors -->
-        <rect x="52" y="156" width="196" height="150" rx="6"/>
-        <rect x="272" y="156" width="196" height="150" rx="6"/>
-        <rect x="78" y="200" width="144" height="80" rx="4" stroke-opacity=".55"/>
-        <rect x="298" y="200" width="144" height="80" rx="4" stroke-opacity=".55"/>
-        <!-- handles -->
-        <path d="M70 178h160M290 178h160" stroke-width="5"/>
-        <!-- drawer -->
-        <rect x="52" y="322" width="416" height="56" rx="6"/>
-        <path d="M170 344h180" stroke-width="5"/>
-        <!-- feet -->
-        <path d="M60 396v20h34v-20M426 396v20h34v-20"/>
-        <path d="M0 417h520" stroke-opacity=".35"/>
-      </g>
-      <!-- knobs -->
-      <g fill="#b98a3a">
-        <circle cx="80" cy="108" r="13"/><circle cx="136" cy="108" r="13"/><circle cx="192" cy="108" r="13"/>
-        <circle cx="328" cy="108" r="13"/><circle cx="384" cy="108" r="13"/><circle cx="440" cy="108" r="13"/>
-      </g>
-      <g stroke="#142b24" stroke-width="3" stroke-linecap="round">
-        <path d="M80 108v-9M136 108l6-7M192 108v-9M328 108l-6-7M384 108v-9M440 108l7 6"/>
-      </g>
-      <!-- clock -->
-      <rect x="232" y="94" width="56" height="28" rx="4" fill="#1c3a31" stroke="#d9b56c" stroke-width="1.5"/>
-      <text x="260" y="114" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600" fill="#d9b56c">19:96</text>
-    </svg>
-  </div>
-</section>
-
-<div class="brands" id="brands">
-  <div class="wrap">
-    <p>Authorised service agents for</p>
-    <ul>
-      <li>Rangemaster</li><li>Falcon</li><li>Mercury</li><li>Lacanche</li><li>La Cornue</li><li>Britannia</li><li>Bertazzoni</li><li>ILVE</li><li>AGA Masterchef</li>
-    </ul>
-  </div>
+<div class="routes two">
+    <a class="route" href="search-check.html">
+      <span class="kicker">Website check</span>
+      <strong>Passes 9 of 10 search checks and 3 of 4 AI checks</strong>
+      <span class="rtext">A strong result. There is one gap worth closing, and we explain it.</span>
+      <span class="go">Read the website check</span>
+    </a>
+    <a class="route dark" href="#designs">
+      <span class="kicker">Design</span>
+      <strong>A design concept</strong>
+      <span class="rtext">A working homepage showing how your new website could look.</span>
+      <span class="go">See the design</span>
+    </a>
 </div>
 
-<section class="story">
-  <div class="wrap story-grid">
-    <div>
-      <div class="eyebrow">Repair, don’t replace</div>
-      <h2>A good range cooker should outlast the kitchen around it.</h2>
-      <p>We started in 1996 as one engineer with a van. Today we’re a team of specialist engineers with a warehouse of spare parts in Northwich, including parts for models other firms call obsolete.</p>
-      <p>That’s why customers so often come to us after being told to buy a new cooker. Usually, they don’t need one.</p>
-    </div>
-    <ol class="steps">
-      <li><div><h3>Tell us the make, model and serial number</h3><p>Not sure where to find them? Send us a photo of the cooker and we’ll work it out.</p></div></li>
-      <li><div><h3>We find the part before we set off</h3><p>We check our own warehouse first, so your engineer arrives with what the job needs.</p></div></li>
-      <li><div><h3>Fixed, tested and guaranteed</h3><p>Most repairs are finished on the first visit and every one carries a 12-month parts and labour warranty.</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="services" id="services">
-  <div class="wrap">
-    <div class="section-head">
-      <div><div class="eyebrow">What we do</div><h2>One specialist for the whole cooker.</h2></div>
-      <p>Gas, LPG, electric, dual fuel or induction. It doesn’t even have to be a range.</p>
-    </div>
-    <div class="cards">
-      <article class="card">
-        <svg viewBox="0 0 48 48" fill="none" stroke="#1c3a31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8a9 9 0 0 0-11 11L7 31a4 4 0 0 0 6 6l12-12a9 9 0 0 0 11-11l-6 6-5-1-1-5z"/></svg>
-        <h3>Repairs</h3>
-        <p>Elements, thermostats, fan motors, hinges, door seals, ignition and flame safety devices, fitted with genuine parts.</p>
-        <a href="#callout">Book a repair</a>
-      </article>
-      <article class="card">
-        <svg viewBox="0 0 48 48" fill="none" stroke="#1c3a31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="8" width="28" height="34" rx="3"/><path d="M18 6h12v6H18zM17 22l4 4 9-9M17 34h14"/></svg>
-        <h3>Servicing &amp; health checks</h3>
-        <p>A full check of burners, ovens, seals and controls to keep your cooker safe and cooking evenly.</p>
-        <a href="#callout">Book a service</a>
-      </article>
-      <article class="card">
-        <svg viewBox="0 0 48 48" fill="none" stroke="#1c3a31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c2 7 10 10 10 20a10 10 0 0 1-20 0c0-5 3-7 4-11 2 2 3 4 3 6 2-4 3-9 3-15z"/><path d="M24 36a4 4 0 0 0 4-4c0-3-4-5-4-8-1 3-4 5-4 8a4 4 0 0 0 4 4z"/></svg>
-        <h3>Gas &amp; LPG installation</h3>
-        <p>Natural gas and LPG cookers installed, converted and commissioned by Gas Safe registered engineers.</p>
-        <a href="#callout">Ask about installation</a>
-      </article>
-      <article class="card">
-        <svg viewBox="0 0 48 48" fill="none" stroke="#1c3a31" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="36" height="28" rx="4"/><circle cx="17" cy="24" r="6"/><circle cx="32" cy="20" r="4"/><circle cx="32" cy="31" r="2.5"/></svg>
-        <h3>Induction &amp; electric</h3>
-        <p>Engineers fully trained on induction hobs and all-electric range cookers, not only gas.</p>
-        <a href="#callout">Book a visit</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="faults on-enamel" id="faults">
-  <div class="wrap faults-grid">
-    <div>
-      <div class="eyebrow">What’s it doing?</div>
-      <h2>Chances are we’ve fixed it this week.</h2>
-      <p>Pick the closest match and we’ll tell you the likely cause. It helps us send the right part with your engineer.</p>
-      <div class="symptoms" id="symptoms"></div>
-    </div>
-    <div class="answer" id="answer" aria-live="polite"></div>
-  </div>
-</section>
-
-<section class="promise">
-  <div class="wrap">
-    <div class="grid">
-      <div><strong>1996</strong><p>Repairing range cookers for thirty years, from one van to a full team.</p></div>
-      <div><strong>12 months</strong><p>Warranty on parts and labour for every domestic repair.</p></div>
-      <div><strong>Genuine</strong><p>Manufacturer parts only, held in our own Cheshire warehouse.</p></div>
-      <div><strong>168990</strong><p>Our Gas Safe registration number. Check it any time.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="reviews" id="reviews">
-  <div class="wrap">
-    <div class="section-head">
-      <div><div class="eyebrow">In customers’ words</div><h2>Recommended by the people who make the cookers.</h2></div>
-      <p>Customers tell us they were sent our way by retailers and by the manufacturers themselves.</p>
-    </div>
-    <div class="quotes">
-      <figure class="quote big">
-        <div class="stars">★★★★★</div>
-        <blockquote>“Another company told us the parts were obsolete and we’d need a new cooker. These engineers found the part and had it working the same day.”</blockquote>
-        <cite>Mercury owner, Cheshire</cite>
-      </figure>
-      <figure class="quote">
-        <div class="stars">★★★★★</div>
-        <blockquote>“Arrived when they said, had the part on the van, left the kitchen spotless.”</blockquote>
-        <cite>Rangemaster owner, North Wales</cite>
-      </figure>
-      <figure class="quote">
-        <div class="stars">★★★★★</div>
-        <blockquote>“Honest advice and no upselling. He even showed us features we’d never used.”</blockquote>
-        <cite>Lacanche owner, Derbyshire</cite>
-      </figure>
-    </div>
-    <p class="placeholder-note">Concept note: these quotes paraphrase themes from the existing reviews page. Swap in real customer wording before launch.</p>
-  </div>
-</section>
-
-<section class="cover" id="areas">
-  <div class="wrap cover-grid">
-    <div>
-      <div class="eyebrow">Where we work</div>
-      <h2>Based in Cheshire. On the road across mainland UK.</h2>
-      <p>Our engineers travel as far north as Glasgow and Edinburgh. Give us your postcode and we’ll tell you when we’re next nearby.</p>
-      <div class="hero-cta"><a class="btn btn-enamel" href="#callout">Check your postcode</a></div>
-    </div>
-    <ul class="regions">
-      <li>North West England</li><li>North East England</li><li>Yorkshire &amp; Humberside</li><li>West Midlands</li><li>East Midlands</li><li>East Anglia</li><li>London &amp; Home Counties</li><li>South of England</li><li>South West England</li><li>Wales</li><li>Scotland</li>
-    </ul>
-  </div>
-</section>
-
-<section class="callout on-enamel" id="callout">
-  <div class="wrap callout-grid">
-    <div>
-      <div class="eyebrow">Request a callout</div>
-      <h2>Let’s get it cooking again.</h2>
-      <p class="lede">Tell us about your cooker and what it’s doing. We’ll check parts and come back to you with a date.</p>
-      <a class="phone" href="tel:03334330918">0333 433 0918</a>
-    </div>
-    <form onsubmit="return false">
-      <label>Your name<input type="text" autocomplete="name"></label>
-      <label>Phone<input type="tel" autocomplete="tel"></label>
-      <label>Postcode<input type="text" autocomplete="postal-code"></label>
-      <label>Cooker make
-        <select><option>Rangemaster</option><option>Falcon</option><option>Mercury</option><option>Lacanche</option><option>La Cornue</option><option>Britannia</option><option>Bertazzoni</option><option>ILVE</option><option>AGA Masterchef</option><option>Something else</option></select>
-      </label>
-      <label>Model<input type="text" placeholder="e.g. Classic Deluxe 110"></label>
-      <label>Serial number<input type="text" placeholder="If you can find it"></label>
-      <label class="full">What’s it doing?<textarea rows="3"></textarea></label>
-      <button class="btn btn-enamel" type="submit">Request a callout</button>
-      <small>Can’t find the model or serial number? Send a photo and we’ll identify it.</small>
-    </form>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a class="logo" href="#"><svg><use href="#dial"/></svg><span class="logo-text">Range Cooker Repairs<small>Est. 1996 · Cheshire</small></span></a>
-        <p>Unit 66 Cosgrove Business Park,<br>Daisy Bank Lane, Northwich,<br>Cheshire CW9 6FY</p>
+<section id="designs">
+  <h2>A design concept</h2>
+  <p class="sub">Open it to scroll through the whole page. Nothing here is final, and nothing on your current website has been changed.</p>
+  <div class="grid single">
+    <article class="design">
+      <a class="shot" href="design.html"><img src="designs/thumb-1.jpg" alt="The first screen of Range Cooker Repairs concept" width="960" height="600" loading="lazy"></a>
+      <div class="dtext">
+        <h3>Range Cooker Repairs concept</h3>
+        <p>A new look drawn from cooker enamel and brass fittings, with the makes you cover up front.</p>
+        <p class="links"><a class="btn" href="design.html">Open this design</a><a class="ghost" href="brand.html">Brand board</a></p>
       </div>
-      <div><h4>Services</h4><ul><li><a href="#services">Repairs</a></li><li><a href="#services">Servicing</a></li><li><a href="#services">Installation</a></li><li><a href="#services">Induction</a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="#">About us</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#areas">Areas covered</a></li><li><a href="#">News</a></li></ul></div>
-      <div><h4>Contact</h4><ul><li><a href="tel:03334330918">0333 433 0918</a></li><li><a href="#callout">Request a callout</a></li><li>Gas Safe No. 168990</li></ul></div>
-    </div>
-    <div class="legal">
-      <span>© 1996–2026 Range Cooker Repairs, a division of Appliance Installations Ltd. Company No. 6246372.</span>
-      <span>Terms · Privacy · Cookies</span>
-    </div>
+    </article>
   </div>
-</footer>
+</section>
+</div>
 
-<script>
-  // Fault finder: symptom -> likely part. Parts are those listed on the current site.
-  const faults = [
-    { s: 'Oven won’t heat', part: 'Fan or base element', why: 'When an oven stays cold or heats unevenly, the element has usually failed. If the element is fine, the thermostat is next.' },
-    { s: 'Burner won’t stay lit', part: 'Thermocouple or flame safety device', why: 'The safety device cuts the gas when it can’t sense a flame. When it wears out, the burner lights and then goes out.' },
-    { s: 'Door drops or won’t shut', part: 'Hinges, roller carriers or catch', why: 'Heavy range doors wear their hinges and carriers over the years. Replacing them brings the door back square.' },
-    { s: 'Heat escaping round the door', part: 'Door seal', why: 'A tired seal lets heat out, so cooking takes longer and the outside of the cooker runs hot.' },
-    { s: 'Noisy fan', part: 'Fan motor', why: 'A rattling, grinding or silent fan means the motor bearings are on their way out.' },
-    { s: 'Grill not working', part: 'Grill element', why: 'Grill elements fail in the same way as oven elements, and are a quick swap.' },
-    { s: 'Worn markings', part: 'Decals and cosmetic parts', why: 'We replace worn control markings, knobs and trim so the cooker looks right as well as working right.' }
-  ];
-  const box = document.getElementById('symptoms'), out = document.getElementById('answer');
-  function show(i) {
-    [...box.children].forEach((b, n) => b.setAttribute('aria-pressed', n === i));
-    const f = faults[i];
-    out.innerHTML = '<small>Most likely cause</small><h3>' + f.part + '</h3><p>' + f.why + '</p>' +
-      '<div class="van"><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h10v9H2zM12 9h4.5l3.5 3.5V15h-8z"/><circle cx="6" cy="16.500" r="1.800"/><circle cx="16" cy="16.500" r="1.800"/></svg>A part our engineers normally carry on the van</div>' +
-      '<a class="btn btn-enamel" href="#callout">Request a callout for this</a>';
-  }
-  faults.forEach((f, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = f.s; b.onclick = () => show(i); box.appendChild(b); });
-  show(0);
-</script>
+<footer><div class="wrap">
+  <p><svg class="pod" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg>Prepared by Pete Owen Design, 23 November 2026. These are ideas for discussion, not the live Range Cooker Repairs website. Nothing on your current website has been changed.</p>
+  
+</div></footer>
+
 </body>
 </html>
