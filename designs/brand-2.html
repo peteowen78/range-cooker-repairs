@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Range Cooker Repairs — brand board 2 (Blue flame) (concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#f7f6f2; --white:#fff; --ink:#12161d; --muted:#5b6370; --flame:#1f55f0; --flame-deep:#1238b0; --flame-tint:#e6edff; --tip:#ff8a3c; --line:#e2e0d8;
+    --display:'Bricolage Grotesque',system-ui,sans-serif; --sans:'DM Sans',system-ui,sans-serif; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: var(--sans); background: var(--paper); color: var(--ink); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  svg { display: block; max-width: 100%; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 28px; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 800; letter-spacing: -.03em; line-height: 1; text-wrap: balance; }
+  .kicker { display: inline-flex; align-items: center; gap: 8px; font-size: .82rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--flame); }
+  .kicker::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--tip); }
+  .logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; font-family: var(--display); font-weight: 800; font-size: 1.18rem; letter-spacing: -.03em; line-height: .95; }
+  .logo svg { width: 40px; height: 40px; flex: none; }
+
+  .top { padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .top .wrap { display: flex; justify-content: space-between; align-items: center; }
+  .top a.back { font-weight: 600; font-size: .93rem; color: var(--flame); text-decoration: none; }
+  .intro { padding: 72px 0 40px; }
+  .intro h1 { font-size: clamp(2.8rem, 6.4vw, 5.4rem); margin: 18px 0 22px; max-width: 11em; }
+  .intro h1 span { color: var(--flame); }
+  .intro p { font-size: 1.18rem; color: var(--muted); max-width: 38em; }
+  section { padding: 64px 0; border-top: 1px solid var(--line); }
+  .head { display: grid; grid-template-columns: 300px 1fr; gap: 48px; margin-bottom: 36px; }
+  .head h2 { font-size: 2.2rem; margin-top: 12px; }
+  .head p { color: var(--muted); max-width: 40em; align-self: end; }
+
+  .logos { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; }
+  .tile { border-radius: 20px; min-height: 250px; display: grid; place-items: center; padding: 30px; position: relative; background: var(--white); border: 1px solid var(--line); }
+  .tile.ink { background: var(--ink); color: #fff; border: 0; }
+  .tile.blue { background: var(--flame); color: #fff; border: 0; }
+  .tile small { position: absolute; left: 20px; bottom: 16px; font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; opacity: .6; }
+  .xl { font-size: 3rem; gap: 20px; }
+  .xl svg { width: 104px; height: 104px; }
+  .mark svg { width: 120px; height: 120px; }
+  .oneline { font-size: 1.5rem; line-height: 1; }
+  .sizes { display: flex; align-items: end; gap: 22px; }
+  .rings { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 16px; }
+  .rings div { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 24px; text-align: center; }
+  .rings svg { width: 68px; height: 68px; margin: 0 auto 12px; }
+  .rings b { display: block; font-family: var(--display); font-size: 1.15rem; letter-spacing: -.02em; }
+  .rings span { font-size: .88rem; color: var(--muted); }
+
+  .swatches { display: grid; grid-template-columns: 2fr 1.2fr 1.2fr 1fr .6fr; gap: 16px; }
+  .sw { border-radius: 20px; height: 210px; padding: 20px; display: flex; flex-direction: column; justify-content: flex-end; font-size: .86rem; }
+  .sw b { font-family: var(--display); font-size: 1.2rem; letter-spacing: -.02em; }
+
+  .type { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+  .type > div { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 34px; }
+  .meta { font-size: .76rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--flame); }
+  .type .big { font-family: var(--display); font-weight: 800; letter-spacing: -.035em; font-size: clamp(2.6rem, 5.4vw, 4.6rem); line-height: .95; margin: 14px 0 18px; }
+  .type .body { font-size: 1.1rem; margin: 14px 0 18px; }
+  .alpha { color: var(--muted); font-size: .95rem; word-break: break-all; }
+
+  .voice { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .voice article { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 28px; }
+  .voice h3 { font-size: 1.4rem; margin-bottom: 10px; }
+  .voice p { font-size: .96rem; color: var(--muted); }
+  .voice .say { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); font-family: var(--display); font-weight: 700; font-size: 1.15rem; letter-spacing: -.02em; line-height: 1.2; color: var(--flame-deep); }
+  .voice .not { margin-top: 8px; font-size: .88rem; color: #9aa0a9; text-decoration: line-through; }
+  .lines { margin-top: 16px; background: var(--flame); color: #fff; border-radius: 20px; padding: 44px; display: grid; gap: 10px; }
+  .lines p { font-family: var(--display); font-weight: 800; letter-spacing: -.03em; font-size: clamp(1.6rem, 3.2vw, 2.6rem); line-height: 1.05; }
+  .lines p:nth-child(even) { opacity: .6; }
+
+  .apps { display: grid; grid-template-columns: 1.6fr 1fr; gap: 16px; }
+  .app { border-radius: 20px; background: var(--white); border: 1px solid var(--line); padding: 28px; }
+  .app small { display: block; margin-top: 16px; font-size: .72rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .phone { width: 210px; margin: 0 auto; background: var(--ink); border-radius: 30px; padding: 10px; }
+  .phone .screen { background: var(--paper); border-radius: 22px; padding: 18px 14px; display: grid; gap: 10px; }
+  .phone h3 { font-size: 1.35rem; }
+  .phone h3 span { color: var(--flame); }
+  .phone p { font-size: .72rem; color: var(--muted); line-height: 1.4; }
+  .phone .b { background: var(--flame); color: #fff; border-radius: 10px; padding: 10px; text-align: center; font-weight: 700; font-size: .8rem; }
+  .apps2 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 16px; }
+  .sticker { width: 190px; height: 190px; margin: 0 auto; border-radius: 28px; background: var(--flame); color: #fff; display: grid; place-items: center; text-align: center; padding: 18px; }
+  .sticker svg { width: 48px; height: 48px; margin: 0 auto 8px; }
+  .sticker b { font-family: var(--display); font-size: 1.05rem; letter-spacing: -.02em; line-height: 1.05; display: block; }
+  .sticker span { display: block; font-size: .72rem; font-weight: 600; margin-top: 6px; opacity: .85; }
+  .cardm { background: var(--ink); color: #fff; border-radius: 14px; aspect-ratio: 85/55; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
+  .cardm p { font-size: .8rem; color: rgba(255,255,255,.75); line-height: 1.5; }
+  .cardm p b { color: #fff; }
+  .polo { display: grid; place-items: center; }
+
+  @media (max-width: 900px) {
+    .head, .logos, .type, .voice, .apps, .apps2 { grid-template-columns: 1fr; gap: 16px; }
+    .rings, .swatches { grid-template-columns: 1fr 1fr; }
+    .sw { height: 140px; }
+    .xl { font-size: 1.9rem; } .xl svg { width: 70px; height: 70px; }
+  }
+</style>
+</head>
+<body>
+<div style="background:#17201B;color:#fff;font:500 14px/1.4 system-ui,sans-serif;padding:9px 20px;position:relative;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;z-index:2147483000"><span style="display:inline-flex;align-items:center;gap:8px"><svg style="height:12px;width:auto;color:#fff" viewBox="0 0 487.5 208.5" role="img" aria-label="Pete Owen Design logo"><path fill="currentColor" d="M487.5,10.6h-41.2v15.5c-15.3-10.6-33.9-16.8-53.8-16.8-30.1,0-57,14.1-74.4,36-17.4-21.9-44.3-36-74.4-36s-57,14.1-74.4,36c-17.4-21.9-44.3-36-74.4-36C44.8,9.4,3.8,48,0,96.9h-.3v100.3h41.2v-14.5c15.3,10.6,33.9,16.8,53.8,16.8,30.1,0,57-14.1,74.4-36,17.4,21.9,44.3,36,74.4,36s57-14.1,74.4-36c17.4,21.9,44.3,36,74.4,36,52.4,0,95.1-42.6,95.1-95.1s0-1.3,0-1.9h0V10.6h0ZM94.6,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM243.5,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8ZM392.4,158.2c-29.7,0-53.8-24.2-53.8-53.8s24.2-53.8,53.8-53.8,53.8,24.2,53.8,53.8-24.2,53.8-53.8,53.8Z"/></svg> Design idea by Pete Owen Design. Not the live Range Cooker Repairs website.</span><a href="../index.html" style="color:#fff;font-weight:700">Back to the start</a></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="burner" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#1f55f0"/><circle cx="20" cy="20" r="10.5" fill="none" stroke="#fff" stroke-width="4.2" stroke-dasharray="3.1 2.4"/><circle cx="20" cy="20" r="3.4" fill="#ff8a3c"/></symbol>
+  <symbol id="burner-white" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#fff"/><circle cx="20" cy="20" r="10.5" fill="none" stroke="#1f55f0" stroke-width="4.2" stroke-dasharray="3.1 2.4"/><circle cx="20" cy="20" r="3.4" fill="#ff8a3c"/></symbol>
+</svg>
+
+<div class="top"><div class="wrap">
+  <a class="logo" href="design-2.html"><svg><use href="#burner"/></svg><span>Range Cooker<br>Repairs</span></a>
+  <a class="back" href="design-2.html">View the homepage design →</a>
+</div></div>
+
+<div class="intro"><div class="wrap">
+  <div class="kicker">Brand concept 2 · Blue flame</div>
+  <h1>A healthy flame burns <span>blue.</span></h1>
+  <p>Every gas engineer knows it: a clean blue flame means the cooker is working properly. This concept builds the whole brand on that one sign of a job done right. It is bright, modern and quick to use, and it makes a thirty-year-old firm look like the easiest one to book.</p>
+</div></div>
+
+<section><div class="wrap">
+  <div class="head"><div><div class="kicker">01 Logo</div><h2>The burner ring</h2></div>
+    <p>The mark is a lit burner seen from above: a ring of blue flame with a warm centre, set in a rounded square like an app icon. It reads instantly at small sizes on a phone, a van door or a uniform.</p></div>
+  <div class="logos">
+    <div class="tile"><span class="logo xl"><svg><use href="#burner"/></svg><span>Range Cooker<br>Repairs</span></span><small>Primary</small></div>
+    <div class="tile blue"><span class="logo oneline"><svg><use href="#burner-white"/></svg><span>Range Cooker<br>Repairs</span></span><small>Reversed, on blue</small></div>
+    <div class="tile ink mark"><svg><use href="#burner"/></svg><small>Mark only</small></div>
+  </div>
+  <div class="rings">
+    <div><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="#1f55f0" stroke-width="5" stroke-dasharray="3.6 2.8"/><circle cx="20" cy="20" r="3.6" fill="#ff8a3c"/></svg><b>Repair</b><span>Full ring: back to a clean flame</span></div>
+    <div><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="#1f55f0" stroke-width="5" stroke-dasharray="3.6 2.8"/><path d="m14 20.500 4 4 8-8.500" fill="none" stroke="#12161d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Service</b><span>Ring with a tick: checked</span></div>
+    <div><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="#1f55f0" stroke-width="5" stroke-dasharray="3.6 2.8"/><path d="M20 13v14M13 20h14" stroke="#12161d" stroke-width="3" stroke-linecap="round"/></svg><b>Install</b><span>Ring with a plus: newly fitted</span></div>
+    <div><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="#c9cdd4" stroke-width="5" stroke-dasharray="3.6 2.8"/><path d="M33 20a13 13 0 0 0-13-13" fill="none" stroke="#1f55f0" stroke-width="5" stroke-dasharray="3.6 2.8"/><circle cx="20" cy="20" r="3.6" fill="#12161d"/></svg><b>Parts</b><span>Part-lit ring: the missing piece</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><div><div class="kicker">02 Colour</div><h2>One strong blue</h2></div>
+    <p>Flame blue does nearly all the work, on a warm paper white with ink for text. Tip orange is the hot centre of the flame and appears only as a small dot or star.</p></div>
+  <div class="swatches">
+    <div class="sw" style="background:#1f55f0;color:#fff"><b>Flame blue</b>#1F55F0</div>
+    <div class="sw" style="background:#12161d;color:#fff"><b>Ink</b>#12161D</div>
+    <div class="sw" style="background:#f7f6f2;border:1px solid var(--line)"><b>Paper</b>#F7F6F2</div>
+    <div class="sw" style="background:#e6edff"><b>Flame tint</b>#E6EDFF</div>
+    <div class="sw" style="background:#ff8a3c"><b>Tip</b>#FF8A3C</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><div><div class="kicker">03 Type</div><h2>Big, tight, friendly</h2></div>
+    <p>Bricolage Grotesque gives headlines a confident, slightly quirky character. DM Sans keeps body text clear at any size. Both are free Google fonts.</p></div>
+  <div class="type">
+    <div><span class="meta">Headlines · Bricolage Grotesque</span><p class="big">Sorted in one visit.</p><p class="alpha" style="font-family:var(--display);font-weight:700">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789</p></div>
+    <div><span class="meta">Body · DM Sans</span><p class="body">Gas Safe registered, genuine parts, and a 12-month warranty on every repair.</p><p class="alpha">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><div><div class="kicker">04 Voice</div><h2>Short and useful</h2></div>
+    <p>Someone with a broken cooker wants an answer, not a brochure. Lead with what happens next.</p></div>
+  <div class="voice">
+    <article><h3>Quick</h3><p>Short sentences. Say the outcome first.</p><p class="say">“Range cooker playing up? Sorted in one visit.”</p><p class="not">High-quality range cooker servicing and repairs covering UK Mainland.</p></article>
+    <article><h3>Helpful</h3><p>Explain the fault in the customer’s words, then name the part.</p><p class="say">“Burner won’t stay lit? It’s usually the thermocouple.”</p><p class="not">FSD replacement services available.</p></article>
+    <article><h3>Straight</h3><p>Facts over adjectives: the warranty, the number, the date.</p><p class="say">“12 months’ warranty. Parts and labour. Every repair.”</p><p class="not">Unrivalled, best-in-class service.</p></article>
+  </div>
+  <div class="lines"><p>Sorted in one visit.</p><p>A healthy flame burns blue.</p><p>Let’s get it cooking again.</p><p>The firm other firms recommend.</p></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head"><div><div class="kicker">05 In use</div><h2>On the van, on the phone</h2></div>
+    <p>A white van with one blue band is cheap to wrap and easy to spot. The same icon follows the customer from the van to the booking page to the sticker inside the oven door.</p></div>
+  <div class="apps">
+    <div class="app">
+      <svg viewBox="0 0 640 300" role="img" aria-label="Van livery mock-up">
+        <ellipse cx="320" cy="270" rx="290" ry="10" fill="rgba(18,22,29,.1)"/>
+        <path d="M40 250V90a22 22 0 0 1 22-22h350a20 20 0 0 1 14 6l92 62a40 40 0 0 1 16 22l14 46v46z" fill="#fff" stroke="#d6d4cc" stroke-width="2"/>
+        <path d="M41 170h575l-8-26H41z" fill="#1f55f0"/>
+        <path d="M41 196h567v54H41z" fill="#1f55f0"/>
+        <path d="M41 170h575v26H41z" fill="#1238b0"/>
+        <path d="M436 92h-16v52h94l-54-40a40 40 0 0 0-24-12z" fill="#12161d" opacity=".88"/>
+        <path d="M410 70v180" stroke="#d6d4cc" stroke-width="2"/>
+        <g transform="translate(66 86)"><use href="#burner" width="58" height="58"/></g>
+        <text font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="27" letter-spacing="-.8" fill="#12161d"><tspan x="136" y="110">Range Cooker</tspan><tspan x="136" y="138">Repairs</tspan></text>
+        <text x="66" y="189" font-family="DM Sans, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2" fill="#fff">SORTED IN ONE VISIT · GAS SAFE 168990</text>
+        <text x="66" y="232" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="28" letter-spacing="-.6" fill="#fff">0333 433 0918</text>
+        <circle cx="150" cy="252" r="34" fill="#12161d"/><circle cx="150" cy="252" r="14" fill="#c9cdd4"/>
+        <circle cx="500" cy="252" r="34" fill="#12161d"/><circle cx="500" cy="252" r="14" fill="#c9cdd4"/>
+      </svg>
+      <small>Van livery</small>
+    </div>
+    <div class="app">
+      <div class="phone"><div class="screen">
+        <span class="logo" style="font-size:.72rem;gap:6px"><svg style="width:24px;height:24px"><use href="#burner"/></svg><span>Range Cooker<br>Repairs</span></span>
+        <h3>Playing up? <span>Sorted in one visit.</span></h3>
+        <p>Repairs, servicing and installation. Gas Safe registered.</p>
+        <div class="b">Book a visit</div>
+      </div></div>
+      <small>Mobile homepage</small>
+    </div>
+  </div>
+  <div class="apps2">
+    <div class="app"><div class="sticker"><div><svg><use href="#burner-white"/></svg><b>Serviced by Range Cooker Repairs</b><span>0333 433 0918</span></div></div><small>Service sticker</small></div>
+    <div class="app"><div class="cardm"><span class="logo" style="font-size:1rem"><svg style="width:34px;height:34px"><use href="#burner"/></svg><span>Range Cooker<br>Repairs</span></span><p><b>Your engineer today</b><br>12-month parts &amp; labour warranty<br>0333 433 0918 · Gas Safe 168990</p></div><small>Engineer’s card</small></div>
+    <div class="app polo">
+      <svg viewBox="0 0 220 190" role="img" aria-label="Uniform polo shirt mock-up" style="width:220px">
+        <path d="M70 14 30 34 8 78l30 16 12-20v102h120V74l12 20 30-16-22-44-40-20c-6 12-18 18-40 18S76 26 70 14z" fill="#12161d"/>
+        <path d="M70 14c6 12 18 18 40 18s34-6 40-18l-12-4c-4 8-14 12-28 12s-24-4-28-12z" fill="#1f55f0"/>
+        <g transform="translate(128 62)"><use href="#burner" width="22" height="22"/></g>
+      </svg>
+      <small>Uniform</small>
+    </div>
+  </div>
+</div></section>
+
+</body>
+</html>
